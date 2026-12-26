@@ -1,5 +1,6 @@
 (asdf:defsystem "aoc2026"
   :description "Advent of Code 2026"
+  :depends-on ("split-sequence")
   :serial t
   :components ((:module "src"
                 :components

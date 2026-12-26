@@ -1,6 +1,5 @@
 (defpackage :aoc2026/day02
   (:use :cl)
-  (:import-from :aoc2026/utils #:read-lines)
   (:export #:part1 #:part2))
 
 (in-package :aoc2026/day02)
